@@ -1,0 +1,1 @@
+EGX stored statements
